@@ -5,33 +5,18 @@
 
   if (!filters || !timeline) return;
 
-  // Both filters share the same newest-first order, regardless of HTML placement.
-  const groupsByYear = [...timeline.querySelectorAll('.pub-year')]
-    .sort((a, b) => Number(b.dataset.year) - Number(a.dataset.year));
-  timeline.append(...groupsByYear);
-
   const buttons = [...filters.querySelectorAll('[data-filter]')];
   const publications = [...timeline.querySelectorAll('.publication')];
-  const yearGroups = groupsByYear.map((element) => ({
-    element,
-    label: element.querySelector('.pub-year-label'),
-    publications: [...element.querySelectorAll('.publication')],
-  }));
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  function animatePublications(filter) {
+  function animatePublications() {
     if (typeof timeline.animate !== 'function') return;
 
     // Cancel pending entrances before a new filter is applied.
     timeline.getAnimations({ subtree: true }).forEach((animation) => animation.cancel());
     if (reducedMotion.matches) return;
 
-    const visibleElements = yearGroups
-      .filter(({ element }) => !element.hidden)
-      .flatMap(({ label, publications }) => [
-        ...(filter === 'all' && label ? [label] : []),
-        ...publications.filter((publication) => !publication.hidden),
-      ]);
+    const visibleElements = publications.filter((publication) => !publication.hidden);
 
     visibleElements.forEach((element, index) => {
       element.animate(
@@ -56,10 +41,6 @@
       publication.hidden = filter === 'selected' && publication.dataset.selected !== 'true';
     });
 
-    yearGroups.forEach(({ element, publications }) => {
-      element.hidden = publications.every((publication) => publication.hidden);
-    });
-
     buttons.forEach((button) => {
       button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
     });
@@ -69,7 +50,7 @@
       status.textContent = `${visibleCount} publications shown.`;
     }
 
-    if (animate) animatePublications(filter);
+    if (animate) animatePublications();
   }
 
   buttons.forEach((button) => {

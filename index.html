@@ -95,6 +95,10 @@
         <h2 class="section-heading">News</h2>
         <div class="news-box">
           <div class="list-item news">
+            <time class="date" datetime="2026-12">12.2026</time>
+            <span>Our paper <a href="https://getterupper.github.io/LAWA/" target="_blank" rel="noopener noreferrer">LAWA</a> was accepted to AAAI 2027.</span>
+          </div>
+          <div class="list-item news">
             <time class="date" datetime="2026-05">05.2026</time>
             <span>I co-organized the <a href="https://wbcdcompetition.github.io/" target="_blank" rel="noopener noreferrer">IEEE ICRA 2026 WBCD Challenge</a> in Vienna, Silicon Valley, and Shanghai.</span>
           </div>
@@ -115,7 +119,7 @@
         <h2 class="section-heading">Publications</h2>
         <p class="publication-note">* equal contribution</p>
 
-        <!-- Without JavaScript, all publications and year labels remain visible. -->
+        <!-- Without JavaScript, all publications remain visible. -->
         <div id="pub-filters" class="pub-filters" role="group" aria-label="Filter publications" hidden>
           <button type="button" class="pub-filter-btn" data-filter="selected"
             aria-pressed="false" aria-controls="publication-list">Selected</button>
@@ -125,487 +129,554 @@
         <p id="pub-filter-status" class="visually-hidden" role="status"></p>
 
         <!-- One switch per paper: data-selected="true" includes it in Selected; "false" shows it only in All. -->
-        <!-- Groups are automatically sorted by data-year (newest first); keep source order descending for no-JS readers. -->
-        <div id="publication-list" class="pub-timeline" data-filter="all">
+        <!-- Publications are shown in source order (newest first). -->
+        <div id="publication-list" class="pub-list" data-filter="all">
 
-          <section class="pub-year" data-year="2026" aria-labelledby="publications-2026">
-            <h3 class="pub-year-label" id="publications-2026">2026</h3>
-            <div class="pub-year-list">
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://openphoenix-team.github.io/GIFT-pages/" class="thumbnail">
-                  <img src="assets/publications/gift_framework.png" alt="GIFT" width="2600" height="1677"
-                    loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://openphoenix-team.github.io/GIFT-pages/">GIFT: Guided Intermediate Feature Training via Action-Oriented Structural Supervision for Robotic Manipulation</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a><span class="cofirst-star">*</span>,
-                    <a href="https://getterupper.github.io/">Xiang Li</a><span class="cofirst-star">*</span>,
-                    <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a><span class="cofirst-star">*</span>,
-                    <a href="https://mrsecant.github.io/">Yuhang Zheng</a><span class="cofirst-star">*</span>,
-                    Shuai Tian,
-                    <b>Weize Li</b>,
-                    Linbo Wang,
-                    Chaoyue Li,
-                    Qichao Zhang,
-                    Haoran Li,
-                    Zhongpu Xia,
-                    Ya-Qin Zhang,
-                    <a href="https://yanshuicheng.info/">Shuicheng Yan</a>,
-                    Dongbin Zhao<br>
-                    <i>Preprint</i>, 2026<br>
-                    <a class="pub-link" href="https://openphoenix-team.github.io/GIFT-pages/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/abs/2609.04193">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://getterupper.github.io/LAWA/" class="thumbnail">
-                  <img src="assets/publications/lawa_teaser.png" alt="LAWA" width="3317" height="1276"
-                    loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://getterupper.github.io/LAWA/">Latent Action as Intention Enables Efficient Future Imagination for World Action Models</a></h4>
-                  <p>
-                    <a href="https://getterupper.github.io/">Xiang Li</a><span class="cofirst-star">*</span>,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a><span class="cofirst-star">*</span>,
-                    <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a><span class="cofirst-star">*</span>,
-                    Huailiang Ma<span class="cofirst-star">*</span>,
-                    Feng Yu,
-                    <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
-                    Xian Nie,
-                    Shanshuai Yuan,
-                    Yujie Zang,
-                    <b>Weize Li</b>,
-                    Shuai Tian,
-                    Moyang Liu,
-                    Ya-Qin Zhang,
-                    <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
-                    <i>Preprint</i>, 2026<br>
-                    <a class="pub-link" href="https://getterupper.github.io/LAWA/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/abs/2608.24882">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="true">
-                <a href="https://arxiv.org/pdf/2607.02503" class="thumbnail">
-                  <img src="assets/publications/VTWAM.png" alt="VT-WAM" width="200" height="130"
-                    loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://arxiv.org/pdf/2607.02503">VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation</a></h4>
-                  <p>
-                    Shuai Tian,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
-                    <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
-                    <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
-                    Yujie Zang,
-                    Yuxing Qin,
-                    <b>Weize Li</b>,
-                    Haoran Li,
-                    <a href="https://wenchaoding.github.io/">Wenchao Ding</a>,
-                    Dongbin Zhao<br>
-                    <i>Preprint</i>, 2026<br>
-                    <a class="pub-link" href="https://arxiv.org/pdf/2607.02503">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="true">
-                <a href="https://arxiv.org/abs/2604.21914" class="thumbnail">
-                  <img src="assets/publications/vistabot_pipeline.png" alt="VistaBot" width="200" height="130"
-                    loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://arxiv.org/abs/2604.21914">VistaBot: View-Robust Robot Manipulation via Spatiotemporal-Aware View Synthesis</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a><span
-                      class="cofirst-star">*</span>,
-                    <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a><span
-                      class="cofirst-star">*</span>,
-                    <b>Weize Li</b>,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
-                    Yating Feng,
-                    <a href="https://getterupper.github.io/">Xiang Li</a>,
-                    <a href="https://philipflyg.github.io/">Pengfei Li</a>,
-                    <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
-                    <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
-                    <i>ICRA 2026</i><br>
-                    <a class="pub-link" href="https://arxiv.org/abs/2604.21914">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://arxiv.org/abs/2604.20834" class="thumbnail">
-                  <img src="assets/publications/pokevla.png" alt="PokéVLA" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://arxiv.org/abs/2604.20834">PokéVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge
-                    Guidance</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
-                    Xiang Li,
-                    <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
-                    Yuhang Zheng,
-                    Shuai Tian,
-                    <b>Weize Li</b>,
-                    Linbo Wang,
-                    Senyu Fei,
-                    Pengfei Li,
-                    Yinfeng Gao,
-                    Zebin Xing,
-                    <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
-                    Qichao Zhang,
-                    Haoran Li,
-                    <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
-                    <i>Preprint</i>, 2026<br>
-                    <a class="pub-link" href="https://arxiv.org/abs/2604.20834">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="true">
-                <a href="https://mrsecant.github.io/OmniVTA/" class="thumbnail">
-                  <img src="assets/publications/OmniVTA.png" alt="OmniVTA" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://mrsecant.github.io/OmniVTA/">OmniVTA: Visuo-Tactile World Modeling for Contact-Rich
-                      Robotic Manipulation</a></h4>
-                  <p>
-                    <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
-                    <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
-                    <b>Weize Li</b>,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
-                    Yujie Zang,
-                    Shuai Tian,
-                    <a href="https://getterupper.github.io/">Xiang Li</a>,
-                    <a href="https://cehao1.github.io/">Ce Hao</a>,
-                    <a href="https://chengaopro.github.io/">Chen Gao</a>,
-                    Si Liu,
-                    Haoran Li,
-                    <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
-                    <a href="https://yanshuicheng.info/">Shuicheng Yan</a>,
-                    <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
-                    <i>Preprint</i>, 2026
-                    <span class="oral"> · EAI Top10 Dataset Award</span><br>
-                    <a class="pub-link"
-                      href="https://mrsecant.github.io/OmniVTA/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/pdf/2603.19201">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://huggingface.co/datasets/tars-robotics/OmniVitac">Dataset</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="true">
-                <a href="https://wiyh.tars-ai.com/" class="thumbnail">
-                  <img src="assets/publications/wiyh_corl_teaser.png" alt="World in Your Hands" width="200" height="130"
-                    loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://wiyh.tars-ai.com/">World in Your Hands: A Large-Scale and Open-source Ecosystem for
-                      Learning Human-centric Manipulation in the Wild</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a><span
-                      class="cofirst-star">*</span>,
-                    Jichao Peng<span class="cofirst-star">*</span>,
-                    <b>Weize Li</b><span class="cofirst-star">*</span>,
-                    <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
-                    <a href="https://getterupper.github.io/">Xiang Li</a>,
-                    Yujie Jin, Julong Wei, Guanhua Zhang, Ruiling Zheng, Ming Cao,
-                    Songen Gu, Zhenhong Zou, Kaige Li, Ke Wu, Mingmin Yang, Jiahao Liu,
-                    Pengfei Li, Hengjie Si, Feiyu Zhu, Wang Fu, Likun Wang, Ruiwen Yao,
-                    <a href="https://zjru.github.io/">Jieru Zhao</a>,
-                    <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
-                    <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
-                    <i>CoRL</i>, 2026<br>
-                    <a class="pub-link" href="https://wiyh.tars-ai.com/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/abs/2512.24310">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://github.com/tars-robotics/World-In-Your-Hands">Code</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://garlicba.github.io/LiteVGGT/" class="thumbnail">
-                  <img src="assets/publications/litevggt_teaser.png" alt="LiteVGGT" width="200" height="130"
-                    loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://garlicba.github.io/LiteVGGT/">LiteVGGT: Boosting Vanilla VGGT via Geometry-aware
-                      Cached Token Merging</a></h4>
-                  <p>
-                    <a href="https://garlicba.github.io/">Zhijian Shu</a>,
-                    <a href="https://clinplayer.github.io/">Cheng Lin</a>,
-                    <a href="https://github.com/xbillowy">Tao Xie</a>,
-                    <a href="https://yvanyin.net/">Wei Yin</a>,
-                    <a href="https://github.com/fanerlight">Ben Li</a>,
-                    <a href="https://openreview.net/profile?id=~Zhiyuan_Pu1">Zhiyuan Pu</a>,
-                    <b>Weize Li</b>,
-                    <a href="https://yoyo000.github.io/">Yao Yao</a>,
-                    <a href="https://openreview.net/profile?id=~Xun_Cao1">Xun Cao</a>,
-                    <a href="https://xy-guo.github.io/">Xiaoyang Guo</a>,
-                    <a href="https://xxlong0.github.io/">Xiao-xiao Long</a><br>
-                    <i>CVPR 2026</i><br>
-                    <a class="pub-link"
-                      href="https://garlicba.github.io/LiteVGGT/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/abs/2512.04939">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://github.com/GarlicBa/LiteVGGT-repo">Code</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://ieeexplore.ieee.org/abstract/document/11696016/" class="thumbnail">
-                  <img src="assets/publications/driving_scaling_teaser.jpg" alt="Data Scaling Laws for Autonomous Driving" width="1485" height="1096"
-                    loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://ieeexplore.ieee.org/abstract/document/11696016/">Data Scaling Laws for Imitation Learning-Based End-to-End Autonomous Driving</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
-                    Pengxuan Yang,
-                    Zhongpu Xia,
-                    Qichao Zhang,
-                    <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
-                    Ben Lu,
-                    Teng Zhang,
-                    Chao Han,
-                    <b>Weize Li</b>,
-                    <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a>,
-                    Xianpeng Lang,
-                    Xiangyuan Lan,
-                    Dongbin Zhao<br>
-                    <i>ICRA</i>, 2026<br>
-                    <a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11696016/">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/abs/2412.02689">arXiv</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://github.com/ucaszyp/Driving-Scaling-Law">Repository</a>
-                  </p>
-                </div>
-              </div>
-
+          <div class="list-item publication" data-selected="true">
+            <a href="https://roboagentlab.github.io/" class="thumbnail">
+              <img src="assets/publications/roboagentlab_teaser.jpg" alt="RoboAgentLab" width="1512" height="800"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://roboagentlab.github.io/">RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving</a></h4>
+              <p>
+                <a href="https://borisguo6.github.io/">Jingxiang Guo</a><span class="cofirst-star">*</span>,
+                <a href="https://b1ue-jay.github.io/homepage/">Jiaqi Bai</a><span class="cofirst-star">*</span>,
+                <b>Weize Li</b><span class="cofirst-star">*</span>,
+                <a href="https://zangyujie2004.github.io/">Yujie Zang</a><span class="cofirst-star">*</span>,
+                Haoyuan Deng,
+                Haichao Liu,
+                Puming Jiang,
+                Huang Huang,
+                Peiqi Yu,
+                Zihan Ding,
+                Quanyi Li,
+                Zeyi Li,
+                Jiayi Li,
+                Yanzhe Chen,
+                Yiyuan Pan,
+                Shangtao Li,
+                Siyuan Cen,
+                Haoyi Duan,
+                Chen Gao,
+                Jindou Jia,
+                Jiachen Li,
+                Zhigen Zhao,
+                Kaixin Li,
+                Kevin Qinghong Lin,
+                Kevin Yuchen Ma,
+                Anxing Xiao,
+                Cunjun Yu,
+                Kaiyuan Chen,
+                Yongxi Lai,
+                Shuangyu Xie,
+                Xiaopan Zhang,
+                Haoyu Zhao,
+                Uksang Yoo,
+                Zehao Wang,
+                <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
+                Xinyue Zhu,
+                Kaichen Zhou,
+                Zhenyu Wei,
+                <a href="https://sites.google.com/view/showlab">Mike Zheng Shou</a>,
+                <a href="https://ziweiwangthu.github.io/">Ziwei Wang</a>,
+                <a href="https://yan-wu.com/">Yan Wu</a>,
+                <a href="https://dingmyu.github.io/">Mingyu Ding</a>,
+                <a href="https://drzhuoxu.github.io/">Zhuo Xu</a>,
+                <a href="https://jiachenli94.github.io/">Jiachen Li</a>,
+                <a href="https://yilundu.github.io/">Yilun Du</a>,
+                <a href="https://yukezhu.me/">Yuke Zhu</a>,
+                <a href="https://jiajunwu.com/">Jiajun Wu</a>,
+                <a href="https://www.comp.nus.edu.sg/~dyhsu/">David Hsu</a>,
+                <a href="https://goldberg.berkeley.edu/">Ken Goldberg</a>,
+                <a href="https://marsyang.site/">Jianfei Yang</a>,
+                <a href="https://yanshuicheng.info/">Shuicheng Yan</a><br>
+                <span class="venue venue-preprint">Preprint 2026</span><br>
+                <a class="pub-link" href="https://roboagentlab.github.io/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2611.39431">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/RoboAgentLab/RoboAgentLab">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/RoboAgentLab/awesome-agentic-robotics">Awesome List</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://huggingface.co/RoboAgentLab/datasets">Dataset</a>
+              </p>
             </div>
-          </section>
+          </div>
 
-          <section class="pub-year" data-year="2025" aria-labelledby="publications-2025">
-            <h3 class="pub-year-label" id="publications-2025">2025</h3>
-            <div class="pub-year-list">
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://arxiv.org/abs/2511.21887" class="thumbnail">
-                  <img src="assets/publications/uniart_pipeline.png" alt="UniArt" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://arxiv.org/abs/2511.21887">UniArt: Unified 3D Representation for Generating 3D
-                      Articulated Objects with Open-Set Articulation</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=uUd5v2cAAAAJ&amp;hl=en">Bu Jin</a>,
-                    <b>Weize Li</b>,
-                    <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
-                    <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
-                    Zhengyi Zhou,
-                    <a href="https://yoyo000.github.io/">Yao Yao</a><br>
-                    <i>In Submission</i>, 2025<br>
-                    <a class="pub-link" href="https://arxiv.org/abs/2511.21887">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="true">
-                <a href="https://wbcdcompetition.github.io/2025/index.html" class="thumbnail">
-                  <img src="assets/publications/wbcd_final.svg" alt="WBCD" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://wbcdcompetition.github.io/2025/index.html">Taming VR Teleoperation and Learning
-                      from Demonstration for Multi-Task Bimanual Table Service Manipulation</a></h4>
-                  <p>
-                    <b>Weize Li</b>,
-                    <a href="https://absrat.com/">Zhengxiao Han</a>,
-                    <a href="https://davidlxu.github.io/">Lixin Xu</a>,
-                    <a href="https://changerc77.github.io/">Xiangyu Chen</a>,
-                    <a href="https://harrisonbounds.github.io/">Harrison Bounds</a>,
-                    Chenrui Zhang,
-                    <a href="https://scholar.google.com/citations?user=RYKMFp4AAAAJ&amp;hl=en">Yifan Xu</a><br>
-                    <i>Technical Report</i>, 2025 · IEEE ICRA WBCD 2025 Challenge
-                    <span class="oral"> · 1st Place (Table Service Track)</span><br>
-                    <a class="pub-link"
-                      href="https://wbcdcompetition.github.io/2025/index.html">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/abs/2508.14542">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="true">
-                <a href="https://dl.acm.org/doi/abs/10.1145/3746267.3762173" class="thumbnail">
-                  <img src="assets/publications/robogem_teaser.svg" alt="RoboGEM" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://dl.acm.org/doi/abs/10.1145/3746267.3762173">RoboGEM: Learning Language-guided
-                      Robotic Manipulation via Generalizable and Efficient Feature Distillation</a></h4>
-                  <p>
-                    <a href="https://www.linkedin.com/in/chunzheng-wang-06a024366/">Chunzheng Wang</a>,
-                    <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
-                    <a href="https://changerc77.github.io/">Xiangyu Chen</a>,
-                    <b>Weize Li</b>,
-                    <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a>,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=zh-CN">Yupeng Zheng</a><br>
-                    <i>ACM MM 2025</i>
-                    <span class="oral"> · Best Paper Award @ RoboSoft'25</span><br>
-                    <a class="pub-link" href="https://dl.acm.org/doi/abs/10.1145/3746267.3762173">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://arxiv.org/abs/2505.01729" class="thumbnail">
-                  <img src="assets/publications/ppmethod_new.png" alt="PosePilot" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://arxiv.org/abs/2505.01729">PosePilot: Steering Camera Pose for Generative World
-                      Models with Self-supervised Depth</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=uUd5v2cAAAAJ&amp;hl=en">Bu Jin</a><span
-                      class="cofirst-star">*</span>,
-                    <b>Weize Li</b><span class="cofirst-star">*</span>,
-                    Baihan Yang,
-                    Zhenxin Zhu,
-                    Junpeng Jiang,
-                    <a href="https://c7w.tech/about/">Huan-ang Gao</a>,
-                    Haiyang Sun,
-                    Kun Zhan,
-                    Hengtong Hu,
-                    Xueyang Zhang,
-                    <a href="https://scholar.google.com/citations?user=Z_QY_VwAAAAJ">Peng Jia</a>,
-                    <a href="https://sites.google.com/view/fromandto">Hao Zhao</a><br>
-                    <i>IROS 2025</i><br>
-                    <a class="pub-link" href="https://arxiv.org/abs/2505.01729">Paper</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://github.com/EricLee0224/awesome-nerf-editing" class="thumbnail">
-                  <img src="assets/publications/survey_teaser_new2.png" alt="Radiance Field Survey" width="200"
-                    height="130" loading="lazy" decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://github.com/EricLee0224/awesome-nerf-editing">Radiance Field-Based 3D Editing: A
-                      Survey</a></h4>
-                  <p>
-                    <b>Weize Li</b><span class="cofirst-star">*</span>,
-                    <a href="https://tianshukuai.github.io/">Tianshu Kuai</a><span class="cofirst-star">*</span>,
-                    <a href="https://c7w.tech/about/">Huan-ang Gao</a>,
-                    <a href="https://xiangyueliu.github.io/">Xiangyue Liu</a>,
-                    <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>, et al.<br>
-                    <i>In Submission</i>, 2025<br>
-                    <a class="pub-link" href="https://github.com/EricLee0224/awesome-nerf-editing">Awesome List</a>
-                  </p>
-                </div>
-              </div>
-
+          <div class="list-item publication" data-selected="false">
+            <a href="https://openphoenix-team.github.io/GIFT-pages/" class="thumbnail">
+              <img src="assets/publications/gift_framework.png" alt="GIFT" width="2600" height="1677"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://openphoenix-team.github.io/GIFT-pages/">GIFT: Guided Intermediate Feature Training via Action-Oriented Structural Supervision for Robotic Manipulation</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a><span class="cofirst-star">*</span>,
+                <a href="https://getterupper.github.io/">Xiang Li</a><span class="cofirst-star">*</span>,
+                <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a><span class="cofirst-star">*</span>,
+                <a href="https://mrsecant.github.io/">Yuhang Zheng</a><span class="cofirst-star">*</span>,
+                Shuai Tian,
+                <b>Weize Li</b>,
+                Linbo Wang,
+                Chaoyue Li,
+                Qichao Zhang,
+                Haoran Li,
+                Zhongpu Xia,
+                Ya-Qin Zhang,
+                <a href="https://yanshuicheng.info/">Shuicheng Yan</a>,
+                Dongbin Zhao<br>
+                <span class="venue venue-preprint">Preprint 2026</span><br>
+                <a class="pub-link" href="https://openphoenix-team.github.io/GIFT-pages/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2609.04193">Paper</a>
+              </p>
             </div>
-          </section>
+          </div>
 
-          <section class="pub-year" data-year="2024" aria-labelledby="publications-2024">
-            <h3 class="pub-year-label" id="publications-2024">2024</h3>
-            <div class="pub-year-list">
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://jxbbb.github.io/TOD3Cap/" class="thumbnail">
-                  <img src="assets/publications/tod3cap.png" alt="TOD3Cap" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://jxbbb.github.io/TOD3Cap/">TOD3Cap: Towards 3D Dense Captioning in Outdoor
-                      Scenes</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=uUd5v2cAAAAJ&amp;hl=en">Bu Jin</a>,
-                    <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
-                    <a href="https://github.com/Philipflyg">Pengfei Li</a>,
-                    <b>Weize Li</b>,
-                    <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
-                    Sujie Hu,
-                    <a href="https://liuxinyv.github.io/">Xinyu Liu</a>,
-                    Jinwei Zhu,
-                    <a href="https://scholar.google.com/citations?user=4PXGeaYAAAAJ">Zhijie Yan</a>,
-                    Haiyang Sun,
-                    Kun Zhan,
-                    <a href="https://scholar.google.com/citations?user=Z_QY_VwAAAAJ">Peng Jia</a>,
-                    <a href="https://www.xxlong.site/">Xiaoxiao Long</a>,
-                    <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
-                    <a href="https://sites.google.com/view/fromandto">Hao Zhao</a><br>
-                    <i>ECCV 2024</i><br>
-                    <a class="pub-link" href="https://jxbbb.github.io/TOD3Cap/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://arxiv.org/abs/2403.19589">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://github.com/jxbbb/TOD3Cap">Code</a>
-                  </p>
-                </div>
-              </div>
-
+          <div class="list-item publication" data-selected="false">
+            <a href="https://getterupper.github.io/LAWA/" class="thumbnail">
+              <img src="assets/publications/lawa_teaser.png" alt="LAWA" width="3317" height="1276"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://getterupper.github.io/LAWA/">Latent Action as Intention Enables Efficient Future Imagination for World Action Models</a></h4>
+              <p>
+                <a href="https://getterupper.github.io/">Xiang Li</a><span class="cofirst-star">*</span>,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a><span class="cofirst-star">*</span>,
+                <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a><span class="cofirst-star">*</span>,
+                Huailiang Ma<span class="cofirst-star">*</span>,
+                Feng Yu,
+                <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
+                Xian Nie,
+                Shanshuai Yuan,
+                <a href="https://zangyujie2004.github.io/">Yujie Zang</a>,
+                <b>Weize Li</b>,
+                Shuai Tian,
+                Moyang Liu,
+                Ya-Qin Zhang,
+                <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
+                <span class="venue venue-accepted">AAAI Conference on Artificial Intelligence (AAAI) 2027</span><br>
+                <a class="pub-link" href="https://getterupper.github.io/LAWA/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2608.24882">Paper</a>
+              </p>
             </div>
-          </section>
+          </div>
 
-          <section class="pub-year" data-year="2023" aria-labelledby="publications-2023">
-            <h3 class="pub-year-label" id="publications-2023">2023</h3>
-            <div class="pub-year-list">
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://github.com/EricLee0224/PAD" class="thumbnail">
-                  <img src="assets/publications/pad.png" alt="PAD" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://github.com/EricLee0224/PAD">PAD: A Dataset and Benchmark for Pose-agnostic Anomaly
-                      Detection</a></h4>
-                  <p>
-                    <a href="https://scholar.google.com/citations?user=CMYTxUEAAAAJ&amp;hl=en">Qiang Zhou</a><span
-                      class="cofirst-star">*</span>,
-                    <b>Weize Li</b><span class="cofirst-star">*</span>,
-                    <a href="https://jianglh-whu.github.io/">Lihan Jiang</a>,
-                    <a href="https://github.com/Cross-ZBuild">Guoliang Wang</a>,
-                    <a href="https://air.tsinghua.edu.cn/en/info/1046/1196.htm">Guyue Zhou</a>,
-                    <a href="https://www.shanghangzhang.com/">Shanghang Zhang</a>,
-                    <a href="https://sites.google.com/view/fromandto">Hao Zhao</a><br>
-                    <i>NeurIPS 2023</i><br>
-                    <a class="pub-link" href="https://arxiv.org/abs/2310.07716">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a class="pub-link" href="https://github.com/EricLee0224/PAD">Code</a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="list-item publication" data-selected="false">
-                <a href="https://link.springer.com/article/10.1007/s00521-023-08571-4" class="thumbnail">
-                  <img src="assets/publications/irflmdnn.png" alt="IRFLMDNN" width="200" height="130" loading="lazy"
-                    decoding="async">
-                </a>
-                <div class="project-description">
-                  <h4><a href="https://link.springer.com/article/10.1007/s00521-023-08571-4">IRFLMDNN: Hybrid Model for
-                      PMU Data Anomaly Detection and Re-filling</a></h4>
-                  <p>
-                    Miao Yu,
-                    Chenyu Yang<span class="cofirst-star">*</span>,
-                    <b>Weize Li</b><span class="cofirst-star">*</span>,
-                    Weijie Du,
-                    Jinglin Li<br>
-                    <i>Neural Computing and Applications</i>, 2023<br>
-                    <a class="pub-link" href="https://link.springer.com/article/10.1007/s00521-023-08571-4">Paper</a>
-                  </p>
-                </div>
-              </div>
-
+          <div class="list-item publication" data-selected="true">
+            <a href="https://arxiv.org/pdf/2607.02503" class="thumbnail">
+              <img src="assets/publications/VTWAM.png" alt="VT-WAM" width="200" height="130"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://arxiv.org/pdf/2607.02503">VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation</a></h4>
+              <p>
+                Shuai Tian,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
+                <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
+                <a href="https://zangyujie2004.github.io/">Yujie Zang</a>,
+                Yuxing Qin,
+                <b>Weize Li</b>,
+                Haoran Li,
+                <a href="https://wenchaoding.github.io/">Wenchao Ding</a>,
+                Dongbin Zhao<br>
+                <span class="venue venue-preprint">Preprint 2026</span><br>
+                <a class="pub-link" href="https://arxiv.org/pdf/2607.02503">Paper</a>
+              </p>
             </div>
-          </section>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://tacforesight.github.io/ProjectPage/" class="thumbnail">
+              <img src="assets/publications/tacforesight_pipeline.jpg" alt="TacForeSight" width="1600" height="543"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://tacforesight.github.io/ProjectPage/">TacForeSight: Force-Guided Tactile Latent Prediction for Contact-Rich Manipulation</a></h4>
+              <p>
+                <a href="https://zangyujie2004.github.io/">Yujie Zang</a>,
+                <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
+                Xian Nie,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                Shuai Tian,
+                <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
+                <b>Weize Li</b>,
+                Chen Gao,
+                Zining Wang,
+                <a href="https://yanshuicheng.info/">Shuicheng Yan</a>,
+                <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
+                <span class="venue venue-accepted">IEEE Robotics and Automation Letters (RA-L) 2026</span><br>
+                <a class="pub-link" href="https://tacforesight.github.io/ProjectPage/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2606.11184">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/TacForeSight/TacForeSight">Code</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="true">
+            <a href="https://arxiv.org/abs/2604.21914" class="thumbnail">
+              <img src="assets/publications/vistabot_pipeline.png" alt="VistaBot" width="200" height="130"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://arxiv.org/abs/2604.21914">VistaBot: View-Robust Robot Manipulation via Spatiotemporal-Aware View Synthesis</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a><span
+                  class="cofirst-star">*</span>,
+                <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a><span
+                  class="cofirst-star">*</span>,
+                <b>Weize Li</b>,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                Yating Feng,
+                <a href="https://getterupper.github.io/">Xiang Li</a>,
+                <a href="https://philipflyg.github.io/">Pengfei Li</a>,
+                <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
+                <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
+                <span class="venue venue-accepted">IEEE International Conference on Robotics and Automation (ICRA) 2026</span><br>
+                <a class="pub-link" href="https://arxiv.org/abs/2604.21914">Paper</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://arxiv.org/abs/2604.20834" class="thumbnail">
+              <img src="assets/publications/pokevla.png" alt="PokéVLA" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://arxiv.org/abs/2604.20834">PokéVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge
+                Guidance</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                Xiang Li,
+                <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
+                Yuhang Zheng,
+                Shuai Tian,
+                <b>Weize Li</b>,
+                Linbo Wang,
+                Senyu Fei,
+                Pengfei Li,
+                Yinfeng Gao,
+                Zebin Xing,
+                <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
+                Qichao Zhang,
+                Haoran Li,
+                <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
+                <span class="venue venue-preprint">Preprint 2026</span><br>
+                <a class="pub-link" href="https://arxiv.org/abs/2604.20834">Paper</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="true">
+            <a href="https://mrsecant.github.io/OmniVTA/" class="thumbnail">
+              <img src="assets/publications/OmniVTA.png" alt="OmniVTA" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://mrsecant.github.io/OmniVTA/">OmniVTA: Visuo-Tactile World Modeling for Contact-Rich
+                  Robotic Manipulation</a></h4>
+              <p>
+                <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
+                <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
+                <b>Weize Li</b>,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                <a href="https://zangyujie2004.github.io/">Yujie Zang</a>,
+                Shuai Tian,
+                <a href="https://getterupper.github.io/">Xiang Li</a>,
+                <a href="https://cehao1.github.io/">Ce Hao</a>,
+                <a href="https://chengaopro.github.io/">Chen Gao</a>,
+                Si Liu,
+                Haoran Li,
+                <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
+                <a href="https://yanshuicheng.info/">Shuicheng Yan</a>,
+                <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
+                <span class="venue venue-accepted">IEEE Transactions on Robotics (T-RO) 2026, Conditionally Accepted</span>
+                <span class="oral"> · EAI Top10 Dataset Award</span><br>
+                <a class="pub-link"
+                  href="https://mrsecant.github.io/OmniVTA/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/pdf/2603.19201">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://huggingface.co/datasets/tars-robotics/OmniVitac">Dataset</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="true">
+            <a href="https://wiyh.tars-ai.com/" class="thumbnail">
+              <img src="assets/publications/wiyh_corl_teaser.png" alt="World in Your Hands" width="200" height="130"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://wiyh.tars-ai.com/">World in Your Hands: A Large-Scale and Open-source Ecosystem for
+                  Learning Human-centric Manipulation in the Wild</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a><span
+                  class="cofirst-star">*</span>,
+                Jichao Peng<span class="cofirst-star">*</span>,
+                <b>Weize Li</b><span class="cofirst-star">*</span>,
+                <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
+                <a href="https://getterupper.github.io/">Xiang Li</a>,
+                Yujie Jin, Julong Wei, Guanhua Zhang, Ruiling Zheng, Ming Cao,
+                Songen Gu, Zhenhong Zou, Kaige Li, Ke Wu, Mingmin Yang, Jiahao Liu,
+                Pengfei Li, Hengjie Si, Feiyu Zhu, Wang Fu, Likun Wang, Ruiwen Yao,
+                <a href="https://zjru.github.io/">Jieru Zhao</a>,
+                <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
+                <a href="https://wenchaoding.github.io/">Wenchao Ding</a><br>
+                <span class="venue venue-accepted">Conference on Robot Learning (CoRL) 2026</span><br>
+                <a class="pub-link" href="https://wiyh.tars-ai.com/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2512.24310">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/tars-robotics/World-In-Your-Hands">Code</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://garlicba.github.io/LiteVGGT/" class="thumbnail">
+              <img src="assets/publications/litevggt_teaser.png" alt="LiteVGGT" width="200" height="130"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://garlicba.github.io/LiteVGGT/">LiteVGGT: Boosting Vanilla VGGT via Geometry-aware
+                  Cached Token Merging</a></h4>
+              <p>
+                <a href="https://garlicba.github.io/">Zhijian Shu</a>,
+                <a href="https://clinplayer.github.io/">Cheng Lin</a>,
+                <a href="https://github.com/xbillowy">Tao Xie</a>,
+                <a href="https://yvanyin.net/">Wei Yin</a>,
+                <a href="https://github.com/fanerlight">Ben Li</a>,
+                <a href="https://openreview.net/profile?id=~Zhiyuan_Pu1">Zhiyuan Pu</a>,
+                <b>Weize Li</b>,
+                <a href="https://yoyo000.github.io/">Yao Yao</a>,
+                <a href="https://openreview.net/profile?id=~Xun_Cao1">Xun Cao</a>,
+                <a href="https://xy-guo.github.io/">Xiaoyang Guo</a>,
+                <a href="https://xxlong0.github.io/">Xiao-xiao Long</a><br>
+                <span class="venue venue-accepted">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026</span><br>
+                <a class="pub-link"
+                  href="https://garlicba.github.io/LiteVGGT/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2512.04939">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/GarlicBa/LiteVGGT-repo">Code</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://ieeexplore.ieee.org/abstract/document/11696016/" class="thumbnail">
+              <img src="assets/publications/driving_scaling_teaser.jpg" alt="Data Scaling Laws for Autonomous Driving" width="1485" height="1096"
+                loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://ieeexplore.ieee.org/abstract/document/11696016/">Data Scaling Laws for Imitation Learning-Based End-to-End Autonomous Driving</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                Pengxuan Yang,
+                Zhongpu Xia,
+                Qichao Zhang,
+                <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
+                Ben Lu,
+                Teng Zhang,
+                Chao Han,
+                <b>Weize Li</b>,
+                <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a>,
+                Xianpeng Lang,
+                Xiangyuan Lan,
+                Dongbin Zhao<br>
+                <span class="venue venue-accepted">IEEE International Conference on Robotics and Automation (ICRA) 2026</span><br>
+                <a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11696016/">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/ucaszyp/Driving-Scaling-Law">Repository</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://arxiv.org/abs/2511.21887" class="thumbnail">
+              <img src="assets/publications/uniart_pipeline.png" alt="UniArt" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://arxiv.org/abs/2511.21887">UniArt: Unified 3D Representation for Generating 3D
+                  Articulated Objects with Open-Set Articulation</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=uUd5v2cAAAAJ&amp;hl=en">Bu Jin</a>,
+                <b>Weize Li</b>,
+                <a href="https://scholar.google.com/citations?user=W-msX90AAAAJ&amp;hl=en">Songen Gu</a>,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
+                Zhengyi Zhou,
+                <a href="https://yoyo000.github.io/">Yao Yao</a><br>
+                <span class="venue venue-preprint">Preprint 2025</span><br>
+                <a class="pub-link" href="https://arxiv.org/abs/2511.21887">Paper</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="true">
+            <a href="https://wbcdcompetition.github.io/2025/index.html" class="thumbnail">
+              <img src="assets/publications/wbcd_final.svg" alt="WBCD" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://wbcdcompetition.github.io/2025/index.html">Taming VR Teleoperation and Learning
+                  from Demonstration for Multi-Task Bimanual Table Service Manipulation</a></h4>
+              <p>
+                <b>Weize Li</b>,
+                <a href="https://absrat.com/">Zhengxiao Han</a>,
+                <a href="https://davidlxu.github.io/">Lixin Xu</a>,
+                <a href="https://changerc77.github.io/">Xiangyu Chen</a>,
+                <a href="https://harrisonbounds.github.io/">Harrison Bounds</a>,
+                Chenrui Zhang,
+                <a href="https://scholar.google.com/citations?user=RYKMFp4AAAAJ&amp;hl=en">Yifan Xu</a><br>
+                <span class="venue venue-preprint">Technical Report 2025</span> · IEEE ICRA WBCD 2025 Challenge
+                <span class="oral"> · 1st Place (Table Service Track)</span><br>
+                <a class="pub-link"
+                  href="https://wbcdcompetition.github.io/2025/index.html">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2508.14542">Paper</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="true">
+            <a href="https://dl.acm.org/doi/abs/10.1145/3746267.3762173" class="thumbnail">
+              <img src="assets/publications/robogem_teaser.svg" alt="RoboGEM" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://dl.acm.org/doi/abs/10.1145/3746267.3762173">RoboGEM: Learning Language-guided
+                  Robotic Manipulation via Generalizable and Efficient Feature Distillation</a></h4>
+              <p>
+                <a href="https://www.linkedin.com/in/chunzheng-wang-06a024366/">Chunzheng Wang</a>,
+                <a href="https://mrsecant.github.io/">Yuhang Zheng</a>,
+                <a href="https://changerc77.github.io/">Xiangyu Chen</a>,
+                <b>Weize Li</b>,
+                <a href="https://openreview.net/profile?id=%7ESongen_Gu2">Songen Gu</a>,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=zh-CN">Yupeng Zheng</a><br>
+                <span class="venue venue-accepted">ACM International Conference on Multimedia (ACM MM) 2025</span>
+                <span class="oral"> · Best Paper Award @ RoboSoft'25</span><br>
+                <a class="pub-link" href="https://dl.acm.org/doi/abs/10.1145/3746267.3762173">Paper</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://arxiv.org/abs/2505.01729" class="thumbnail">
+              <img src="assets/publications/ppmethod_new.png" alt="PosePilot" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://arxiv.org/abs/2505.01729">PosePilot: Steering Camera Pose for Generative World
+                  Models with Self-supervised Depth</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=uUd5v2cAAAAJ&amp;hl=en">Bu Jin</a><span
+                  class="cofirst-star">*</span>,
+                <b>Weize Li</b><span class="cofirst-star">*</span>,
+                Baihan Yang,
+                Zhenxin Zhu,
+                Junpeng Jiang,
+                <a href="https://c7w.tech/about/">Huan-ang Gao</a>,
+                Haiyang Sun,
+                Kun Zhan,
+                Hengtong Hu,
+                Xueyang Zhang,
+                <a href="https://scholar.google.com/citations?user=Z_QY_VwAAAAJ">Peng Jia</a>,
+                <a href="https://sites.google.com/view/fromandto">Hao Zhao</a><br>
+                <span class="venue venue-accepted">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2025</span><br>
+                <a class="pub-link" href="https://arxiv.org/abs/2505.01729">Paper</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://github.com/EricLee0224/awesome-nerf-editing" class="thumbnail">
+              <img src="assets/publications/survey_teaser_new2.png" alt="Radiance Field Survey" width="200"
+                height="130" loading="lazy" decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://github.com/EricLee0224/awesome-nerf-editing">Radiance Field-Based 3D Editing: A
+                  Survey</a></h4>
+              <p>
+                <b>Weize Li</b><span class="cofirst-star">*</span>,
+                <a href="https://tianshukuai.github.io/">Tianshu Kuai</a><span class="cofirst-star">*</span>,
+                <a href="https://c7w.tech/about/">Huan-ang Gao</a>,
+                <a href="https://xiangyueliu.github.io/">Xiangyue Liu</a>,
+                <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>, et al.<br>
+                <span class="venue venue-preprint">In Submission 2025</span><br>
+                <a class="pub-link" href="https://github.com/EricLee0224/awesome-nerf-editing">Awesome List</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://jxbbb.github.io/TOD3Cap/" class="thumbnail">
+              <img src="assets/publications/tod3cap.png" alt="TOD3Cap" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://jxbbb.github.io/TOD3Cap/">TOD3Cap: Towards 3D Dense Captioning in Outdoor
+                  Scenes</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=uUd5v2cAAAAJ&amp;hl=en">Bu Jin</a>,
+                <a href="https://scholar.google.com/citations?user=anGhGdYAAAAJ&amp;hl=en">Yupeng Zheng</a>,
+                <a href="https://github.com/Philipflyg">Pengfei Li</a>,
+                <b>Weize Li</b>,
+                <a href="https://scholar.google.com/citations?user=Wn2Aic0AAAAJ&amp;hl=en">Yuhang Zheng</a>,
+                Sujie Hu,
+                <a href="https://liuxinyv.github.io/">Xinyu Liu</a>,
+                Jinwei Zhu,
+                <a href="https://scholar.google.com/citations?user=4PXGeaYAAAAJ">Zhijie Yan</a>,
+                Haiyang Sun,
+                Kun Zhan,
+                <a href="https://scholar.google.com/citations?user=Z_QY_VwAAAAJ">Peng Jia</a>,
+                <a href="https://www.xxlong.site/">Xiaoxiao Long</a>,
+                <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen</a>,
+                <a href="https://sites.google.com/view/fromandto">Hao Zhao</a><br>
+                <span class="venue venue-accepted">European Conference on Computer Vision (ECCV) 2024</span><br>
+                <a class="pub-link" href="https://jxbbb.github.io/TOD3Cap/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://arxiv.org/abs/2403.19589">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/jxbbb/TOD3Cap">Code</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://github.com/EricLee0224/PAD" class="thumbnail">
+              <img src="assets/publications/pad.png" alt="PAD" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://github.com/EricLee0224/PAD">PAD: A Dataset and Benchmark for Pose-agnostic Anomaly
+                  Detection</a></h4>
+              <p>
+                <a href="https://scholar.google.com/citations?user=CMYTxUEAAAAJ&amp;hl=en">Qiang Zhou</a><span
+                  class="cofirst-star">*</span>,
+                <b>Weize Li</b><span class="cofirst-star">*</span>,
+                <a href="https://jianglh-whu.github.io/">Lihan Jiang</a>,
+                <a href="https://github.com/Cross-ZBuild">Guoliang Wang</a>,
+                <a href="https://air.tsinghua.edu.cn/en/info/1046/1196.htm">Guyue Zhou</a>,
+                <a href="https://www.shanghangzhang.com/">Shanghang Zhang</a>,
+                <a href="https://sites.google.com/view/fromandto">Hao Zhao</a><br>
+                <span class="venue venue-accepted">Conference on Neural Information Processing Systems (NeurIPS) 2023</span><br>
+                <a class="pub-link" href="https://arxiv.org/abs/2310.07716">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                <a class="pub-link" href="https://github.com/EricLee0224/PAD">Code</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="list-item publication" data-selected="false">
+            <a href="https://link.springer.com/article/10.1007/s00521-023-08571-4" class="thumbnail">
+              <img src="assets/publications/irflmdnn.png" alt="IRFLMDNN" width="200" height="130" loading="lazy"
+                decoding="async">
+            </a>
+            <div class="project-description">
+              <h4><a href="https://link.springer.com/article/10.1007/s00521-023-08571-4">IRFLMDNN: Hybrid Model for
+                  PMU Data Anomaly Detection and Re-filling</a></h4>
+              <p>
+                Miao Yu,
+                Chenyu Yang<span class="cofirst-star">*</span>,
+                <b>Weize Li</b><span class="cofirst-star">*</span>,
+                Weijie Du,
+                Jinglin Li<br>
+                <span class="venue venue-accepted">Neural Computing and Applications 2023</span><br>
+                <a class="pub-link" href="https://link.springer.com/article/10.1007/s00521-023-08571-4">Paper</a>
+              </p>
+            </div>
+          </div>
 
         </div>
 
